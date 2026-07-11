@@ -26,7 +26,7 @@ Una lista de los mejores canales, grupos y bots de Telegram en español.
 
 | Nombre | Descripción | Telegram | Detalles |
 |--------|-------------|----------|----------|
-| - | - | - | - |
+| Weight Goal Bot | Metas semanales de peso en grupo con fotos, gráficas, recordatorios y 53 logros; disponible en español y otros ocho idiomas | [Abrir](https://t.me/my_weight_goal_bot) | [Detalles](bots/weight-goal-bot.md) |
 
 ## Contribuir
 
