@@ -27,6 +27,7 @@ Una lista de los mejores canales, grupos y bots de Telegram en español.
 | Nombre | Descripción | Telegram | Detalles |
 |--------|-------------|----------|----------|
 | - | - | - | - |
+- [IMBA Wallet Bot](https://t.me/imbawallet_bot) — Billetera cripto multicadena (USDT TRC-20/TON, TON, BTC), tarjetas virtuales Visa/Mastercard (Apple Pay, Google Pay, 3-D Secure), eSIM de viaje en 150+ países y 20,000+ tarjetas de regalo ([imbawallet.com](https://imbawallet.com/)).
 
 ## Contribuir
 
